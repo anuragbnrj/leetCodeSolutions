@@ -855,6 +855,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0200-number-of-islands](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0200-number-of-islands/) | Medium |
 | [0666-path-sum-iv](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0695-max-area-of-island](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -925,6 +926,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0286-walls-and-gates](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0286-walls-and-gates/) | Medium |
 | [0301-remove-invalid-parentheses](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0695-max-area-of-island](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0695-max-area-of-island/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [0994-rotting-oranges](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0994-rotting-oranges/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -990,6 +992,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0666-path-sum-iv](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0666-path-sum-iv/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1257-smallest-common-region](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1257-smallest-common-region/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
@@ -1004,6 +1007,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0666-path-sum-iv](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0666-path-sum-iv/) | Medium |
+| [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
