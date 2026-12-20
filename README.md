@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2126-destroying-asteroids](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2126-destroying-asteroids/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
@@ -840,6 +841,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1762-buildings-with-an-ocean-view](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [2355-maximum-number-of-books-you-can-take](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2355-maximum-number-of-books-you-can-take/) | Hard |
 | [2751-robot-collisions](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2751-robot-collisions/) | Hard |
@@ -1071,6 +1073,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1081-smallest-subsequence-of-distinct-characters/) | Medium |
 | [1762-buildings-with-an-ocean-view](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1762-buildings-with-an-ocean-view/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2355-maximum-number-of-books-you-can-take](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2355-maximum-number-of-books-you-can-take/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Randomized
