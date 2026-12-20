@@ -369,6 +369,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0486-predict-the-winner](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0486-predict-the-winner/) | Medium |
+| [0776-split-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0776-split-bst/) | Medium |
 | [1545-find-kth-bit-in-nth-binary-string](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1545-find-kth-bit-in-nth-binary-string/) | Medium |
 | [3483-unique-3-digit-even-numbers](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3483-unique-3-digit-even-numbers/) | Easy |
 ## Simulation
@@ -1000,6 +1001,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0666-path-sum-iv](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
+| [0776-split-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0776-split-bst/) | Medium |
 | [1257-smallest-common-region](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1257-smallest-common-region/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
@@ -1015,6 +1017,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0666-path-sum-iv](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0666-path-sum-iv/) | Medium |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0742-closest-leaf-in-a-binary-tree/) | Medium |
+| [0776-split-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1644-lowest-common-ancestor-of-a-binary-tree-ii/) | Medium |
 | [1740-find-distance-in-a-binary-tree](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1740-find-distance-in-a-binary-tree/) | Medium |
@@ -1158,6 +1161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0776-split-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0776-split-bst/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Memoization
 | Problem Name | Difficulty |
