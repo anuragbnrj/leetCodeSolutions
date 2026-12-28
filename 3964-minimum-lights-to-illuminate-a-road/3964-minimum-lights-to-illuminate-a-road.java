@@ -19,7 +19,6 @@ class Solution {
         for (int i = 1; i < size; i++) {
             csum[i] = csum[i - 1] + csum[i];
         }
-        System.out.println(Arrays.toString(csum));
 
         int currStreak = 0;
         int ans = 0;
