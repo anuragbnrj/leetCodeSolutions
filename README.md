@@ -106,6 +106,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2361-minimum-costs-using-the-train-line](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2361-minimum-costs-using-the-train-line/) | Hard |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2452-words-within-two-edits-of-dictionary/) | Medium |
 | [2463-minimum-total-distance-traveled](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2463-minimum-total-distance-traveled/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2515-shortest-distance-to-target-string-in-a-circular-array/) | Easy |
 | [2540-minimum-common-value](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2553-separate-the-digits-in-an-array](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2553-separate-the-digits-in-an-array/) | Easy |
@@ -727,6 +728,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1464-maximum-product-of-two-elements-in-an-array/) | Easy |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
+| [2473-minimum-cost-to-buy-apples](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3296-minimum-number-of-seconds-to-make-mountain-height-zero](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3296-minimum-number-of-seconds-to-make-mountain-height-zero/) | Medium |
@@ -1060,6 +1062,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0133-clone-graph](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/0133-clone-graph/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
+| [2473-minimum-cost-to-buy-apples](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2492-minimum-score-of-a-path-between-two-cities/) | Medium |
 | [2685-count-the-number-of-complete-components](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -1074,6 +1077,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Shortest Path
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2473-minimum-cost-to-buy-apples](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2473-minimum-cost-to-buy-apples/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
 | [3620-network-recovery-pathways](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3620-network-recovery-pathways/) | Hard |
 ## Topological Sort
