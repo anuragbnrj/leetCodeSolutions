@@ -3,7 +3,7 @@
 
 public class Solution extends VersionControl {
     public int firstBadVersion(int n) {
-        int beg = 0, end = n;
+        int beg = 1, end = n;
         while (beg < end) {
             int mid = beg + (end - beg) / 2;
 
