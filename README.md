@@ -531,6 +531,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3020-find-the-maximum-number-of-elements-in-subset/) | Medium |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3043-find-the-length-of-the-longest-common-prefix/) | Medium |
+| [3063-linked-list-frequency](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3063-linked-list-frequency/) | Easy |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3090-maximum-length-substring-with-two-occurrences/) | Easy |
 | [3120-count-the-number-of-special-characters-i](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3120-count-the-number-of-special-characters-i/) | Easy |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3121-count-the-number-of-special-characters-ii/) | Medium |
@@ -939,6 +940,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2029-stone-game-ix](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2029-stone-game-ix/) | Medium |
 | [2833-furthest-point-from-origin](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3016-minimum-number-of-pushes-to-type-word-ii/) | Medium |
+| [3063-linked-list-frequency](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3063-linked-list-frequency/) | Easy |
 | [3312-sorted-gcd-pair-queries](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3312-sorted-gcd-pair-queries/) | Hard |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
@@ -984,6 +986,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points/) | Medium |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2095-delete-the-middle-node-of-a-linked-list/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3063-linked-list-frequency](https://github.com/anuragbnrj/leetCodeSolutions/tree/main/3063-linked-list-frequency/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
